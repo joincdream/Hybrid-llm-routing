@@ -1,0 +1,14 @@
+# Secrets
+.env
+
+# Temporary and local test scripts
+test_adk_run.py
+
+# Python cache files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# OS specific files
+.DS_Store
