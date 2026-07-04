@@ -1,5 +1,5 @@
 # Hybrid LLM Routing PoC 계획서
-![[Hybrid-LLM-Routing-01.png|800]]
+![Hybrid-LLM-Routing-01.png|800](images/Hybrid-LLM-Routing-01.png)
 ## 1. 개요 및 목적
 * **목적**: `gemma4:e2b` (로컬)와 `gemini-3.5-flash` (클라우드)를 연동한 하이브리드 라우팅 프로토타입을 구축하여, 엔터프라이즈 환경에서의 비용 절감률과 Latency 최적화 가능성을 검증합니다.
 * **핵심 질문**: "로컬 2B급 모델이 대형 모델로 보내야 할 고난도 질문을 높은 정확도로 골라낼 수 있는가?" 및 "라우팅 추가에 따른 Latency 오버헤드가 허용 범위(50ms 이내)인가?"
